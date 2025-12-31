@@ -1,0 +1,327 @@
+.platform {
+    background: var(--color-bg-primary);
+    position: relative;
+    overflow: hidden;
+}
+
+.platform::before {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 50%;
+    background: radial-gradient(ellipse at right center, rgba(0, 212, 255, 0.1) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.platform-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-4xl);
+    align-items: center;
+}
+
+.platform-info {
+    max-width: 500px;
+}
+
+.platform-info .section-title {
+    text-align: left;
+}
+
+.platform-info .section-description {
+    text-align: left;
+    margin-bottom: var(--spacing-2xl);
+}
+
+.platform-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-2xl);
+}
+
+.platform-feature {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md);
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-md);
+    transition: all var(--transition-base);
+}
+
+.platform-feature:hover {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: rgba(0, 212, 255, 0.2);
+}
+
+.platform-feature .feature-icon {
+    font-size: var(--font-size-xl);
+}
+
+.platform-feature .feature-text {
+    font-size: var(--font-size-sm);
+    font-weight: 500;
+    color: var(--color-text-secondary);
+}
+
+.platform-downloads {
+    display: flex;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.download-btn {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-lg);
+    background: var(--color-bg-card);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: var(--radius-lg);
+    transition: all var(--transition-base);
+    color: var(--color-text-primary);
+}
+
+.download-btn:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(0, 212, 255, 0.3);
+    transform: translateY(-2px);
+}
+
+.download-btn svg {
+    width: 28px;
+    height: 28px;
+}
+
+.download-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.download-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+}
+
+.download-store {
+    font-size: var(--font-size-base);
+    font-weight: 600;
+}
+
+/* Phone Mockup */
+.platform-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.phone-mockup {
+    position: relative;
+}
+
+.phone-frame {
+    width: 280px;
+    height: 560px;
+    background: linear-gradient(145deg, #1a1a2e, #0a0a14);
+    border-radius: 40px;
+    padding: 12px;
+    box-shadow:
+        0 0 0 2px rgba(255, 255, 255, 0.1),
+        0 20px 60px rgba(0, 0, 0, 0.5);
+    position: relative;
+    z-index: 1;
+}
+
+.phone-notch {
+    width: 120px;
+    height: 28px;
+    background: #000;
+    border-radius: 0 0 16px 16px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 10;
+}
+
+.phone-screen {
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(180deg, #0d1425 0%, #111b2e 100%);
+    border-radius: 32px;
+    padding: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    margin-top: -14px;
+}
+
+.app-header {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) 0;
+}
+
+.app-logo {
+    width: 32px;
+    height: 32px;
+    background: var(--gradient-primary);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: var(--font-size-sm);
+    color: var(--color-bg-primary);
+}
+
+.app-title {
+    font-weight: 600;
+    font-size: var(--font-size-base);
+}
+
+.app-chart {
+    flex: 1;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: var(--radius-md);
+    padding: var(--spacing-md);
+    margin: var(--spacing-md) 0;
+    display: flex;
+    align-items: flex-end;
+}
+
+.chart-candles {
+    display: flex;
+    align-items: flex-end;
+    gap: 8px;
+    width: 100%;
+    height: 100%;
+}
+
+.candle {
+    flex: 1;
+    border-radius: 2px;
+    transition: height 0.3s ease;
+}
+
+.candle.green {
+    background: linear-gradient(to top, rgba(0, 255, 136, 0.3), var(--color-accent-green));
+}
+
+.candle.red {
+    background: linear-gradient(to top, rgba(255, 100, 100, 0.3), #ff6464);
+}
+
+.app-stats {
+    display: flex;
+    justify-content: space-between;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-md);
+}
+
+.app-stat {
+    flex: 1;
+    background: rgba(255, 255, 255, 0.03);
+    padding: var(--spacing-md);
+    border-radius: var(--radius-md);
+    text-align: center;
+}
+
+.app-stat .label {
+    display: block;
+    font-size: var(--font-size-xs);
+    color: var(--color-text-muted);
+    margin-bottom: 4px;
+}
+
+.app-stat .value {
+    font-size: var(--font-size-base);
+    font-weight: 700;
+}
+
+.app-stat .value.positive {
+    color: var(--color-accent-green);
+}
+
+.app-actions {
+    display: flex;
+    gap: var(--spacing-sm);
+}
+
+.app-btn {
+    flex: 1;
+    padding: var(--spacing-md);
+    border: none;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: var(--font-size-sm);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.app-btn.buy {
+    background: var(--color-accent-green);
+    color: var(--color-bg-primary);
+}
+
+.app-btn.sell {
+    background: #ff6464;
+    color: white;
+}
+
+.phone-glow {
+    position: absolute;
+    inset: -30px;
+    background: radial-gradient(circle at center, rgba(0, 212, 255, 0.2) 0%, transparent 70%);
+    border-radius: 50%;
+    z-index: 0;
+    animation: pulse 3s ease-in-out infinite;
+}
+
+@media (max-width: 1024px) {
+    .platform-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .platform-info {
+        max-width: 100%;
+    }
+
+    .platform-info .section-title,
+    .platform-info .section-description {
+        text-align: center;
+    }
+
+    .platform-downloads {
+        justify-content: center;
+    }
+
+    .platform-visual {
+        order: -1;
+    }
+}
+
+@media (max-width: 480px) {
+    .platform-features {
+        grid-template-columns: 1fr;
+    }
+
+    .platform-downloads {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .download-btn {
+        width: 100%;
+        max-width: 220px;
+        justify-content: center;
+    }
+
+    .phone-frame {
+        width: 240px;
+        height: 480px;
+    }
+}

@@ -1,0 +1,146 @@
+.how-it-works {
+    background: var(--gradient-dark);
+    position: relative;
+    overflow: hidden;
+}
+
+.how-it-works::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(0, 212, 255, 0.08) 0%, transparent 70%);
+    pointer-events: none;
+}
+
+.how-header {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto var(--spacing-4xl);
+}
+
+.steps-container {
+    position: relative;
+    max-width: 1000px;
+    margin: 0 auto var(--spacing-3xl);
+}
+
+.steps-line {
+    position: absolute;
+    top: 80px;
+    left: 10%;
+    right: 10%;
+    height: 2px;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(0, 212, 255, 0.3) 20%,
+            rgba(0, 212, 255, 0.3) 80%,
+            transparent);
+}
+
+.steps-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--spacing-2xl);
+    position: relative;
+    z-index: 1;
+}
+
+.step-card {
+    text-align: center;
+    position: relative;
+}
+
+.step-number-badge {
+    position: absolute;
+    top: 0;
+    right: var(--spacing-xl);
+    font-size: var(--font-size-xs);
+    font-weight: 700;
+    color: var(--color-accent-primary);
+    opacity: 0.5;
+}
+
+.step-icon {
+    width: 100px;
+    height: 100px;
+    margin: 0 auto var(--spacing-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--color-bg-card);
+    border: 2px solid rgba(0, 212, 255, 0.3);
+    border-radius: 50%;
+    font-size: 2.5rem;
+    transition: all var(--transition-base);
+    position: relative;
+}
+
+.step-icon::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 50%;
+    background: var(--gradient-primary);
+    opacity: 0;
+    transition: opacity var(--transition-base);
+    z-index: -1;
+}
+
+.step-card:hover .step-icon {
+    transform: scale(1.1);
+    border-color: var(--color-accent-primary);
+}
+
+.step-card:hover .step-icon::before {
+    opacity: 0.2;
+}
+
+.step-title {
+    font-size: var(--font-size-xl);
+    font-weight: 700;
+    margin-bottom: var(--spacing-sm);
+}
+
+.step-description {
+    font-size: var(--font-size-base);
+    color: var(--color-text-secondary);
+    line-height: 1.6;
+    max-width: 280px;
+    margin: 0 auto;
+}
+
+.step-connector {
+    display: none;
+}
+
+.how-cta {
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .steps-line {
+        display: none;
+    }
+
+    .steps-grid {
+        grid-template-columns: 1fr;
+        gap: var(--spacing-3xl);
+    }
+
+    .step-card {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+
+    .step-number-badge {
+        right: 0;
+        left: 0;
+        text-align: center;
+        font-size: var(--font-size-4xl);
+        opacity: 0.1;
+    }
+}

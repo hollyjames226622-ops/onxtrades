@@ -1,0 +1,207 @@
+.deposit-container {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.deposit-header h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.deposit-header p {
+    color: var(--color-text-dim);
+    font-size: 14px;
+}
+
+.deposit-grid {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 900px) {
+    .deposit-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.deposit-card {
+    background: var(--color-glass);
+    border: 1px solid var(--color-glass-border);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.deposit-card.highlight {
+    background: linear-gradient(145deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.02) 100%);
+    border: 1px solid rgba(255, 215, 0, 0.1);
+}
+
+.deposit-card h3 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: var(--color-text-secondary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.chain-selector {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.chain-btn {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid var(--color-glass-border);
+    padding: 16px;
+    border-radius: 12px;
+    color: var(--color-text-primary);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-align: left;
+}
+
+.chain-btn:hover {
+    background: rgba(255, 255, 255, 0.05);
+}
+
+.chain-btn.active {
+    border-color: var(--color-primary);
+    background: rgba(255, 215, 0, 0.05);
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.05);
+}
+
+.chain-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.chain-icon.btc {
+    background: #f7931a;
+    color: white;
+}
+
+.chain-icon.eth {
+    background: #627eea;
+    color: white;
+}
+
+.no-address {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    text-align: center;
+    color: var(--color-text-dim);
+    gap: 12px;
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    border: 1px dashed var(--color-glass-border);
+}
+
+.wallet-display {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.qr-placeholder {
+    width: 140px;
+    height: 140px;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #333;
+    gap: 4px;
+    font-size: 12px;
+}
+
+.address-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+    /* Prevent overflow */
+}
+
+.address-group label {
+    font-size: 13px;
+    color: var(--color-text-dim);
+}
+
+.address-box {
+    display: flex;
+    gap: 8px;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid var(--color-glass-border);
+    align-items: center;
+}
+
+.address-text {
+    flex: 1;
+    font-family: 'Courier New', monospace;
+    font-size: 14px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    color: var(--color-primary);
+}
+
+.copy-btn {
+    background: transparent;
+    border: none;
+    color: var(--color-text-secondary);
+    cursor: pointer;
+    padding: 4px;
+    transition: color 0.2s;
+}
+
+.copy-btn:hover {
+    color: white;
+}
+
+.network-badge {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+    padding: 12px;
+    background: rgba(234, 179, 8, 0.1);
+    /* Yellow/Orange tint */
+    border: 1px solid rgba(234, 179, 8, 0.2);
+    border-radius: 8px;
+    color: #fbbf24;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+.deposit-notice {
+    padding: 16px;
+    background: rgba(59, 130, 246, 0.1);
+    border: 1px solid rgba(59, 130, 246, 0.2);
+    border-radius: 12px;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    color: #60a5fa;
+    font-size: 14px;
+}

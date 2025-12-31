@@ -1,0 +1,332 @@
+.trading-container {
+    display: grid;
+    grid-template-columns: 280px 1fr 320px;
+    gap: var(--spacing-xl);
+    height: calc(100vh - 110px);
+}
+
+.market-watch {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.market-search {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 4px 10px;
+    border-radius: var(--radius-md);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.market-search input {
+    background: none;
+    border: none;
+    color: var(--color-text-primary);
+    font-size: 11px;
+    width: 60px;
+}
+
+.market-list {
+    flex: 1;
+    overflow-y: auto;
+    padding-top: var(--spacing-md);
+}
+
+.market-pair-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    margin-bottom: 4px;
+}
+
+.market-pair-item:hover {
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.market-pair-item.active {
+    background: rgba(0, 212, 255, 0.1);
+    border: 1px solid rgba(0, 212, 255, 0.2);
+}
+
+.pair-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.pair-name {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.pair-price {
+    font-size: 11px;
+    color: var(--color-text-dim);
+}
+
+.pair-change {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.trading-terminal {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+    overflow: hidden;
+}
+
+.terminal-header {
+    padding: var(--spacing-lg);
+}
+
+.asset-main h2 {
+    font-size: 20px;
+    margin-bottom: 2px;
+}
+
+.current-price {
+    font-size: 14px;
+    color: var(--color-accent-primary);
+    font-weight: 600;
+}
+
+.price-stats {
+    display: flex;
+    gap: var(--spacing-xl);
+    margin-top: var(--spacing-md);
+}
+
+.price-stats .stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.price-stats .label {
+    font-size: 10px;
+    text-transform: uppercase;
+    color: var(--color-text-dim);
+}
+
+.price-stats .value {
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.terminal-chart {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 300px;
+}
+
+.chart-controls {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.timeframes,
+.chart-types {
+    display: flex;
+    gap: 8px;
+}
+
+.timeframes button,
+.chart-types button {
+    background: none;
+    border: none;
+    color: var(--color-text-dim);
+    font-size: 11px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.timeframes button.active,
+.chart-types button.active {
+    background: rgba(255, 255, 255, 0.05);
+    color: var(--color-text-primary);
+}
+
+.chart-visual {
+    flex: 1;
+    padding: 20px;
+}
+
+.chart-visual svg {
+    width: 100%;
+    height: 100%;
+}
+
+.terminal-orders {
+    height: 200px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.orders-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.orders-table th {
+    text-align: left;
+    font-size: 11px;
+    color: var(--color-text-dim);
+    padding: 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03);
+}
+
+.orders-table td {
+    padding: 10px;
+    font-size: 13px;
+}
+
+.type-buy {
+    color: var(--color-accent-green);
+}
+
+.type-sell {
+    color: #ff6464;
+}
+
+.status-filled {
+    padding: 2px 6px;
+    background: rgba(0, 255, 136, 0.1);
+    color: var(--color-accent-green);
+    border-radius: 4px;
+    font-size: 10px;
+}
+
+.order-panel {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.order-tabs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: rgba(255, 255, 255, 0.03);
+    padding: 4px;
+    border-radius: var(--radius-md);
+}
+
+.order-tabs button {
+    padding: 8px;
+    border: none;
+    background: none;
+    color: var(--color-text-dim);
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+}
+
+.order-tabs button.active {
+    background: var(--color-bg-secondary);
+    color: var(--color-text-primary);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+.order-types {
+    display: flex;
+    gap: 15px;
+}
+
+.order-types button {
+    background: none;
+    border: none;
+    color: var(--color-text-dim);
+    font-size: 12px;
+    padding-bottom: 4px;
+    cursor: pointer;
+}
+
+.order-types button.active {
+    color: var(--color-accent-primary);
+    border-bottom: 2px solid var(--color-accent-primary);
+}
+
+.order-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xl);
+}
+
+.input-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.input-field label {
+    font-size: 11px;
+    color: var(--color-text-dim);
+    text-transform: uppercase;
+}
+
+.input-with-label {
+    display: flex;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: var(--radius-md);
+    padding-right: 12px;
+}
+
+.input-with-label input {
+    flex: 1;
+    background: none;
+    border: none;
+    padding: 12px;
+    color: var(--color-text-primary);
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.input-with-label span {
+    font-size: 12px;
+    color: var(--color-text-dim);
+}
+
+.balance-info {
+    font-size: 11px;
+    color: var(--color-text-muted);
+}
+
+.buy-btn {
+    background: var(--color-accent-green);
+    border-color: var(--color-accent-green);
+    color: #052c1e;
+}
+
+.sell-btn {
+    background: #ff6464;
+    border-color: #ff6464;
+    color: white;
+}
+
+@media (max-width: 1400px) {
+    .trading-container {
+        grid-template-columns: 240px 1fr 280px;
+    }
+}
+
+@media (max-width: 1200px) {
+    .trading-container {
+        grid-template-columns: 1fr 300px;
+        height: auto;
+    }
+
+    .market-watch {
+        display: none;
+    }
+}
